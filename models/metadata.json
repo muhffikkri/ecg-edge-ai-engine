@@ -1,12 +1,14 @@
-    "multiclass_500_to_250": {
-        "model_name": "Pure CNN Multi Class 500Hz to 250Hz",
-        "task_type": "multiclass",
-        "class_list": [
-            "Normal",
-            "AF",
-            "Takikardia",
-            "Bradikardia"
-        ],
-        "source_fs": 500.0,
-        "target_fs": 250.0,
-    },
+{
+    "model_name": "Pure CNN Multi Class 500Hz to 250Hz",
+    "version": "1.0.0",
+    "input_length": 2500,
+    "sampling_rate": 250.0,
+    "labels": [
+        "Normal",
+        "AF",
+        "Takikardia",
+        "Bradikardia"
+    ],
+    "threshold": 0.5,
+    "preprocessing_version": "v5.0_research_grade"
+}
