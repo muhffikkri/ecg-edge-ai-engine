@@ -19,7 +19,7 @@ setup(
     name="ecg_edge_ai_engine",
     version="1.0.0",
     description="A modular black-box 3-lead 250 Hz ECG inference engine for Raspberry Pi",
-    author="Antigravity pair program",
+    author="PKM ECGRhythmia",
     packages=["ecg_edge_ai_engine"],
     package_dir={"ecg_edge_ai_engine": "src"},
     install_requires=requirements,
