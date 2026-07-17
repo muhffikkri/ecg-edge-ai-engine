@@ -1,0 +1,12 @@
+    "multiclass_500_to_250": {
+        "model_name": "Pure CNN Multi Class 500Hz to 250Hz",
+        "task_type": "multiclass",
+        "class_list": [
+            "Normal",
+            "AF",
+            "Takikardia",
+            "Bradikardia"
+        ],
+        "source_fs": 500.0,
+        "target_fs": 250.0,
+    },
